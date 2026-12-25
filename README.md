@@ -2,6 +2,8 @@
 
 Give it a number and get a mountain range. Draw seed `17`, try `18`, then come back to `17`. Every tree will be where you left it.
 
+[Draw a landscape in your browser](https://nickheight.com/labs/#landscape) · [Download version 1.0.0](https://github.com/NickHeight/heightfield/releases/download/v1.0.0/heightfield-1.0.0.zip)
+
 ![Seed 17. A flock of birds crosses the orange sun above eight layers of green mountains.](seed-17.png)
 
 ## Draw your first landscape
@@ -56,4 +58,6 @@ node --test terrain.test.js
 
 The tests check the original drawings against fixed fingerprints, replay seeds, load the browser script and exercise the command line, including its refusal to overwrite a file.
 
-Built by [Nick Height](https://github.com/NickHeight).
+## License
+
+[MIT](LICENSE) · Copyright © 2026 [Nick Height](https://nickheight.com/).
